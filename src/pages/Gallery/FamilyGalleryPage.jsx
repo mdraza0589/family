@@ -2,6 +2,7 @@ import { familyGallery } from "../../data/familyData";
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import Footer from "../../components/common/Footer";
+import FolderCard from "../../components/gallery/FolderCard";
 
 const FamilyGalleryPage = () => {
     const All2 = "/gallery/All/brother1.jpg";
@@ -25,8 +26,18 @@ const FamilyGalleryPage = () => {
     };
 
     return (
-        <div className="bg-[#FAF9F6] min-h-screen text-slate-800 pt-10">
-            <div className="max-w-6xl mx-auto px-6">
+        <div className="bg-[#FAF9F6] min-h-screen text-slate-800 pt-20 sm:pt-14">
+            {/* Fixed Back Button */}
+            <div className="fixed top-6 left-6 z-40">
+                <Link
+                    to="/"
+                    className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm hover:bg-white text-slate-800 px-5 py-2.5 rounded-full shadow-sm border border-slate-200 transition-all font-medium text-sm"
+                >
+                    Back
+                </Link>
+            </div>
+
+            <div className="max-w-6xl mx-auto px-6 pb-20">
                 {/* Header */}
                 <header className="text-center mb-6">
                     <span className="text-amber-700 font-medium tracking-[0.2em] uppercase text-sm">Our Memories</span>
@@ -39,39 +50,15 @@ const FamilyGalleryPage = () => {
                     <img src={All2} alt="Family" className=" object-contain rounded-2xl" />
                 </div>
 
-                {/* Saadi Sahib & Mahima Folder */}
-                <div className="mb-12 flex justify-center">
-                    <div className="group text-center">
-                        {/* Folder Icon */}
-                        <a
-                            href="https://photos.app.goo.gl/SgEmU4CAmSEe4HdG7"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex flex-col items-center"
-                        >
-                            <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                viewBox="0 0 24 24"
-                                fill="currentColor"
-                                className="w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24 
-                           text-amber-400 group-hover:text-amber-500 
-                           transition-all duration-300 group-hover:scale-110"
-                            >
-                                <path d="M10 4H3C1.9 4 1 4.9 1 6v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 
-                2-2V8c0-1.1-.9-2-2-2H12l-2-2z" />
-                            </svg>
-
-                            {/* Folder Name */}
-                            <h3 className="text-sm sm:text-lg md:text-xl font-serif font-bold 
-                           text-slate-900 mt-2">
-                                Saadi (Sahib & Mahima)
-                            </h3>
-
-                            <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                                View Photos & Memories
-                            </p>
-                        </a>
-                    </div>
+                {/* Wedding & Trip Folders */}
+                <div className="mb-12 flex flex-wrap justify-center gap-12 sm:gap-20">
+                    {Object.values(familyGallery.albums).map((album) => (
+                        <FolderCard
+                            key={album.id}
+                            title={album.title}
+                            to={`/family-gallery/${album.id}`}
+                        />
+                    ))}
                 </div>
 
                 {/* Categories */}
@@ -97,13 +84,6 @@ const FamilyGalleryPage = () => {
                             </div>
                         </section>
                     ))}
-                </div>
-
-                {/* Back Button */}
-                <div className="text-center mt-24 mb-6">
-                    <Link to="/" className="text-slate-500 hover:text-slate-900 transition underline underline-offset-8">
-                        ← Back to Home
-                    </Link>
                 </div>
             </div>
 

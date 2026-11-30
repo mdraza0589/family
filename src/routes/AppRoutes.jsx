@@ -4,6 +4,7 @@ import HomePage from "../pages/Home/HomePage";
 import MembersPage from "../pages/Members/MembersPage";
 import ProfilePage from "../pages/Profile/ProfilePage";
 import FamilyGalleryPage from "../pages/Gallery/FamilyGalleryPage";
+import GalleryAlbumPage from "../pages/Gallery/GalleryAlbumPage";
 
 const AppRoutes = () => {
   return (
@@ -30,6 +31,13 @@ const AppRoutes = () => {
           path="/family-gallery"
           element={
             <FamilyGalleryPage />
+          }
+        />
+
+        <Route
+          path="/family-gallery/:albumType"
+          element={
+            <GalleryAlbumPage />
           }
         />
       </Routes>

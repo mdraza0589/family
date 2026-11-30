@@ -1,9 +1,4 @@
-// src/data/familyData.js
-
-export const familyPassword = "1122";
-
-const DEFAULT_IMAGE =
-    "/gallery/profileImage/giveme.png";
+const DEFAULT_IMAGE = "/images/image-6";
 
 const Image6 = "/images/image-6.png";
 const Image7 = "/images/ammi.png";
@@ -1698,6 +1693,47 @@ const video4 = '/gallery/video/video4.mp4'
 
 // ================= FAMILY GALLERY DATA =================
 export const familyGallery = {
+    albums: {
+        wedding: {
+            id: "wedding",
+            title: "Wedding",
+            folders: [
+                {
+                    id: "wedding-sahib-mahima",
+                    name: "Sahib & Mahima",
+                    url: "https://photos.app.goo.gl/SgEmU4CAmSEe4HdG7",
+                },
+                {
+                    id: "wedding-sadaf-rahil",
+                    name: "Sadaf & Rahil",
+                    url: "https://photos.app.goo.gl/VghYhhkT94HbVuDq8",
+                },
+            ],
+        },
+
+        trip: {
+            id: "trip",
+            title: "Trip",
+            folders: [
+                {
+                    id: "trip-amrit-dhara",
+                    name: "Amrit Dhara",
+                    url: "https://photos.app.goo.gl/xcQjwEP5MuoueVaf7",
+                },
+                {
+                    id: "trip-happy-moment",
+                    name: "Happy Moment",
+                    url: "https://photos.app.goo.gl/ABGxGLwYundghhdV9",
+                },
+                {
+                    id: "trip-old-memory",
+                    name: "Old Memory",
+                    url: "https://photos.app.goo.gl/ZQg3pi3N6BvZiWSH6",
+                },
+            ],
+        },
+    },
+
     categories: [
         {
             id: "family-functions",
