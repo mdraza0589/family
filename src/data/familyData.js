@@ -1,4 +1,4 @@
-const DEFAULT_IMAGE = "/images/image-6";
+const DEFAULT_IMAGE = "/user.jpg";
 
 const Image6 = "/images/image-6.png";
 const Image7 = "/images/ammi.png";
@@ -58,7 +58,6 @@ export const family = {
             role: "Father",
             image: "/images/abba.jpg",
             personalInfo: {
-                dob: "1958-04-12",
                 bloodGroup: "B+",
                 education: "High School",
                 father: "Late Shaikh Mohammad Ismail",
@@ -67,7 +66,6 @@ export const family = {
                 hobbies: ["Gardening", "Reading", "Morning Walk"],
                 favoriteColor: "White",
                 favoriteFood: "Dal Chawal",
-                visitedPlaces: ["Bhopal", "Indore", "Delhi"],
                 phone: "9XXXXXXXXX",
                 about:
                     "A disciplined, hardworking man who built the family with honesty and strong values.",
@@ -83,7 +81,6 @@ export const family = {
             role: "Mother",
             image: Image7,
             personalInfo: {
-                dob: "1962-09-18",
                 bloodGroup: "O+",
                 education: "Primary Education",
                 father: "Late Mohammad Hussain",
@@ -92,7 +89,6 @@ export const family = {
                 hobbies: ["Cooking", "Prayer", "Teaching children"],
                 favoriteColor: "Green",
                 favoriteFood: "Biryani",
-                visitedPlaces: ["Saudi"],
                 phone: "9XXXXXXXXX",
                 about:
                     "The emotional pillar of the family, loving, patient, and deeply caring.",
@@ -113,7 +109,6 @@ export const family = {
             image: murtuja_Profile,
             isMarried: true,
             personalInfo: {
-                dob: "01-02-1997",
                 bloodGroup: "O+",
                 education: "Graduate",
                 father: "Shaikh Ali Ullah",
@@ -122,7 +117,6 @@ export const family = {
                 hobbies: ["Traveling", "Social Work"],
                 favoriteColor: "Blue",
                 favoriteFood: "Paneer Curry",
-                visitedPlaces: ["Mumbai", "Delhi"],
                 phone: "9XXXXXXXXX",
                 about: "Eldest sibling, responsible and respected by all.",
                 address: "Sarbhoka, Chhattishgarh"
@@ -132,7 +126,6 @@ export const family = {
                 name: "Fargab aara",
                 image: Image1,
                 personalInfo: {
-                    dob: "-- -- ----",
                     bloodGroup: "B+",
                     education: "Graduate",
                     father: "--",
@@ -141,7 +134,6 @@ export const family = {
                     hobbies: ["Cooking", "Stitching"],
                     favoriteColor: "Pink",
                     favoriteFood: "Chicken Curry",
-                    visitedPlaces: ["Delhi", "Agra"],
                     phone: "",
                     about: "Caring and supportive wife.",
                     address: "Sarbhoka, Chhattishgarh"
@@ -159,7 +151,6 @@ export const family = {
                         name: "Mahima Sultana",
                         image: Image1,
                         personalInfo: {
-                            dob: "",
                             bloodGroup: "",
                             education: "",
                             father: "--",
@@ -168,7 +159,6 @@ export const family = {
                             hobbies: ["Cooking", "Stitching"],
                             favoriteColor: "Pink",
                             favoriteFood: "Chicken Curry",
-                            visitedPlaces: ["Delhi", "Agra"],
                             phone: "",
                             about: "Caring and supportive wife.",
                             address: "Sarbhoka, Chhattishgarh"
@@ -176,7 +166,6 @@ export const family = {
                         },
                     },
                     personalInfo: {
-                        dob: "06-02-1999",
                         bloodGroup: "O+",
                         education: "Masters (MCA)",
                         father: "Murtuja Ali",
@@ -185,7 +174,6 @@ export const family = {
                         hobbies: ["Cycling", "Games", "Football"],
                         favoriteColor: "Black",
                         favoriteFood: "Biryani",
-                        visitedPlaces: ["Delhi", "Mumbai", "Haidrabad", "Bilashpur", "Bhilai"],
                         phone: "",
                         about: "Calm and intelligent.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -199,7 +187,6 @@ export const family = {
                     image: Image6,
                     isMarried: true,
                     personalInfo: {
-                        dob: "17-12-2001",
                         bloodGroup: "A+",
                         education: "Graduate",
                         father: "Murtuja Ali",
@@ -208,7 +195,6 @@ export const family = {
                         hobbies: ["Photography", "Cooking"],
                         favoriteColor: "Pink",
                         favoriteFood: "Pasta",
-                        visitedPlaces: ["Delhi", "Mumbai", "Bishrampur"],
                         phone: "",
                         about: "Creative and family-oriented.",
                         address: "Bishrampur, Chhattishgarh"
@@ -217,7 +203,6 @@ export const family = {
                         name: "Rahil Khan",
                         image: DEFAULT_IMAGE,
                         personalInfo: {
-                            dob: "13-01-1992",
                             bloodGroup: "B+",
                             education: "Graduate",
                             father: "--",
@@ -226,7 +211,6 @@ export const family = {
                             hobbies: ["Driving", "Reading"],
                             favoriteColor: "Black",
                             favoriteFood: "Chicken Curry",
-                            visitedPlaces: ["Qatar"],
                             phone: "",
                             about: "Supportive and caring husband.",
                             address: "Bishrampur, Chhattishgarh"
@@ -241,7 +225,6 @@ export const family = {
                             isMarried: false,
                             spouse: null,
                             personalInfo: {
-                                dob: "18-09-2025",
                                 bloodGroup: "B+",
                                 education: "Playschool",
                                 father: "Rahil Khan",
@@ -250,7 +233,6 @@ export const family = {
                                 hobbies: ["Toys"],
                                 favoriteColor: "Yellow",
                                 favoriteFood: "Milk",
-                                visitedPlaces: ["Bishrampur"],
                                 phone: "",
                                 about: "Beloved first child of Sadaf.",
                                 address: "Bishrampur, Chhattishgarh"
@@ -266,7 +248,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "26-05-2007",
                         bloodGroup: "B+",
                         education: "School",
                         father: "Murtuja Ali",
@@ -275,7 +256,6 @@ export const family = {
                         hobbies: ["Cricket", "Drawing"],
                         favoriteColor: "Red",
                         favoriteFood: "Pizza",
-                        visitedPlaces: ["Delhi", "Mumbai"],
                         phone: "",
                         about: "Energetic and creative.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -293,7 +273,6 @@ export const family = {
             image: kaiser_Profile,
             isMarried: true,
             personalInfo: {
-                dob: "",
                 bloodGroup: "",
                 education: "Hafiz",
                 father: "Shaikh Ali Ullah",
@@ -302,7 +281,6 @@ export const family = {
                 hobbies: [],
                 favoriteColor: "",
                 favoriteFood: "",
-                visitedPlaces: [],
                 phone: "9XXXXXXXXX",
                 about: "",
                 address: ""
@@ -312,7 +290,6 @@ export const family = {
                 name: "Trannum Parveen",
                 image: Image1,
                 personalInfo: {
-                    dob: "01-01-1986",
                     bloodGroup: "B+",
                     education: "Graduate",
                     father: "",
@@ -321,7 +298,6 @@ export const family = {
                     hobbies: ["Cooking"],
                     favoriteColor: "Blue",
                     favoriteFood: "Veg Curry",
-                    visitedPlaces: ["Indore"],
                     phone: "",
                     about: "Kind and supportive.",
                     address: "Nagpur, Chhattishgarh"
@@ -337,7 +313,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "13-10-2005",
                         bloodGroup: "B+",
                         education: "Graduate",
                         father: "Kaisar Ali",
@@ -346,7 +321,6 @@ export const family = {
                         hobbies: ["Social Media", "Traveling"],
                         favoriteColor: "Black",
                         favoriteFood: "Aalu Paratha",
-                        visitedPlaces: ["Bhopal", "Jharkhand", "Mumbai", "Pune", "Delhi", "Nagpur", "Gurgaon", "Jabalpur", "Ranchi", "Raipur", "Durg-Bhilai", "Gujrat", "Bihar",],
                         phone: "",
                         about: "Energetic and playful.",
                         address: "Nagpur, Chhattishgarh"
@@ -359,7 +333,6 @@ export const family = {
                     image: Image6,
                     isMarried: true,
                     personalInfo: {
-                        dob: "14-03-2003",
                         bloodGroup: "A+",
                         education: "Graduate",
                         father: "Kaisar Ali",
@@ -368,7 +341,6 @@ export const family = {
                         hobbies: ["Drawing", "Walking"],
                         favoriteColor: "Blue",
                         favoriteFood: "Biryani",
-                        visitedPlaces: ["Jharkhand", "Ambikapur"],
                         phone: "",
                         about: "Sweet and gentle.",
                         address: "Ghurua, Jharkhand"
@@ -379,7 +351,6 @@ export const family = {
                         name: "Asif Raza",
                         image: asif_Profile,
                         personalInfo: {
-                            dob: "",
                             bloodGroup: "",
                             education: "Graduate",
                             father: "",
@@ -388,7 +359,6 @@ export const family = {
                             hobbies: ["Reading", "Travel"],
                             favoriteColor: "Green",
                             favoriteFood: "Chicken Biryani",
-                            visitedPlaces: ["Indore", "Bhopal"],
                             phone: "",
                             about: "Hardworking and caring.",
                             address: "Ghurua, Jharkhand"
@@ -406,7 +376,6 @@ export const family = {
             image: mashuk_Profile,
             isMarried: true,
             personalInfo: {
-                dob: "17-12-1984",
                 bloodGroup: "A+",
                 education: "Graduate",
                 father: "Shaikh Ali Ullah",
@@ -415,7 +384,6 @@ export const family = {
                 hobbies: ["Reading", "Walking"],
                 favoriteColor: "Grey",
                 favoriteFood: "Chicken Biryani",
-                visitedPlaces: ["Gujrat", "Bhilai", "Raipur"],
                 phone: "9XXXXXXXXX",
                 about: "Quiet and thoughtful.",
                 address: "Sarbhoka, Chhattishgarh"
@@ -426,7 +394,6 @@ export const family = {
                 name: "Sayera Bano",
                 image: Image1,
                 personalInfo: {
-                    dob: "09-10-1995",
                     bloodGroup: "B+",
                     education: "Shooling",
                     father: "--",
@@ -435,7 +402,6 @@ export const family = {
                     hobbies: ["Cooking", "Walking"],
                     favoriteColor: "Blue",
                     favoriteFood: "Biryani",
-                    visitedPlaces: ["Bhilai", "Jharkhand", "GM Complex"],
                     phone: "",
                     about: "Supportive partner.",
                     address: "Sarbhoka, Chhattishgarh"
@@ -449,7 +415,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "08-11-2010",
                         bloodGroup: "B+",
                         education: "School",
                         father: "Mashuk Ali",
@@ -458,7 +423,6 @@ export const family = {
                         hobbies: ["Cricket", "Driving"],
                         favoriteColor: "Blue",
                         favoriteFood: "Rice",
-                        visitedPlaces: ["Bhilai", "Jharkhand", "Ambikapur"],
                         phone: "",
                         about: "Active and friendly.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -472,7 +436,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "07-09-2012",
                         bloodGroup: "O+",
                         education: "School",
                         father: "Mashuk Ali",
@@ -481,7 +444,6 @@ export const family = {
                         hobbies: ["Drawing", "Chess", "Run"],
                         favoriteColor: "Green",
                         favoriteFood: "Paneer",
-                        visitedPlaces: ["Bhilai", "Jharkhand", "Ambikapur"],
                         phone: "",
                         about: "Creative and calm.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -496,7 +458,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "11-10-2015",
                         bloodGroup: "A+",
                         education: "School",
                         father: "Mashuk Ali",
@@ -505,7 +466,6 @@ export const family = {
                         hobbies: ["Walking"],
                         favoriteColor: "Red",
                         favoriteFood: "Rice",
-                        visitedPlaces: ["Bhilai"],
                         phone: "",
                         about: "Cheerful and playful.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -520,7 +480,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "15-09-2025",
                         bloodGroup: "B+",
                         education: "School",
                         father: "Mashuk Ali",
@@ -529,7 +488,6 @@ export const family = {
                         hobbies: ["Sleeping"],
                         favoriteColor: "Pink",
                         favoriteFood: "Milk",
-                        visitedPlaces: ["Sarbhoka"],
                         phone: "",
                         about: "Soft-spoken and sweet.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -547,7 +505,6 @@ export const family = {
             image: washuk_Profile,
             isMarried: true,
             personalInfo: {
-                dob: "01-01-1981",
                 bloodGroup: "B+",
                 education: "School Pass Out",
                 father: "Shaikh Ali Ullah",
@@ -556,7 +513,6 @@ export const family = {
                 hobbies: ["Driving  ", "Walking"],
                 favoriteColor: "Navy Blue",
                 favoriteFood: "Chicken Curry",
-                visitedPlaces: ["Indore", "Bhilai", "Raipur", "Bilashpur"],
                 phone: "9XXXXXXXXX",
                 about: "Active and energetic.",
                 address: "Sarbhoka, Chhattishgarh"
@@ -566,7 +522,6 @@ export const family = {
                 name: "Ronak Aara",
                 image: Image1,
                 personalInfo: {
-                    dob: "22-05-1987",
                     bloodGroup: "O+",
                     education: "School Pass Out",
                     father: "--",
@@ -575,7 +530,6 @@ export const family = {
                     hobbies: ["Cooking", "Walking"],
                     favoriteColor: "Green",
                     favoriteFood: "Pulao Chicken",
-                    visitedPlaces: ["Ambikapur", "Jharkhand"],
                     phone: "",
                     about: "Polite and supportive.",
                     address: "Sarbhoka, Chhattishgarh"
@@ -590,7 +544,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "03-07-2009",
                         bloodGroup: "B+",
                         education: "School",
                         father: "Washuk Ali",
@@ -599,7 +552,6 @@ export const family = {
                         hobbies: ["Cricket", "Badminton"],
                         favoriteColor: "Blue",
                         favoriteFood: "Rice",
-                        visitedPlaces: ["Tara", "Jharkhand"],
                         phone: "",
                         about: "Sporty and confident.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -614,7 +566,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "20-04-2013",
                         bloodGroup: "O+",
                         education: "School",
                         father: "Washuk Ali",
@@ -623,7 +574,6 @@ export const family = {
                         hobbies: ["Cycling", "Cricket"],
                         favoriteColor: "Black",
                         favoriteFood: "Pani Puri",
-                        visitedPlaces: ["Nagpur", "Tara", "Ambikapur"],
                         phone: "",
                         about: "Quiet and smart.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -638,7 +588,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "27-12-2017",
                         bloodGroup: "A+",
                         education: "School",
                         father: "Washuk Ali",
@@ -647,7 +596,6 @@ export const family = {
                         hobbies: ["Drawing"],
                         favoriteColor: "Green",
                         favoriteFood: "Roti Sabji",
-                        visitedPlaces: ["Nagpur", "Tara"],
                         phone: "",
                         about: "Creative and shy.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -662,7 +610,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "03-07-2006",
                         bloodGroup: "B+",
                         education: "School",
                         father: "Washuk Ali",
@@ -671,7 +618,6 @@ export const family = {
                         hobbies: ["Coloring", "Cooking"],
                         favoriteColor: "Blue",
                         favoriteFood: "Chicken Pulao",
-                        visitedPlaces: ["Nagpur", "Tara"],
                         phone: "",
                         about: "Sweet and cheerful.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -689,7 +635,6 @@ export const family = {
             image: mutabbar_Profile,
             isMarried: true,
             personalInfo: {
-                dob: "29-05-1986",
                 bloodGroup: "O+",
                 education: "Graduate",
                 father: "Shaikh Ali Ullah",
@@ -698,7 +643,6 @@ export const family = {
                 hobbies: ["Business", "Helping People"],
                 favoriteColor: "Brown",
                 favoriteFood: "Biryani",
-                visitedPlaces: ["Delhi", "Mumbai"],
                 phone: "9XXXXXXXXX",
                 about: "Hardworking and practical.",
                 address: "Sarbhoka, Chhattishgarh"
@@ -708,7 +652,6 @@ export const family = {
                 name: "Taiba Khatun",
                 image: Image1,
                 personalInfo: {
-                    dob: "29-05-1989",
                     bloodGroup: "A+",
                     education: "Graduate",
                     father: "Mohammad Aslam",
@@ -717,7 +660,6 @@ export const family = {
                     hobbies: ["Cooking"],
                     favoriteColor: "Green",
                     favoriteFood: "Dal Rice",
-                    visitedPlaces: ["Jharkhand"],
                     phone: "",
                     about: "Simple and caring.",
                     address: "Sarbhoka, Chhattishgarh"
@@ -732,7 +674,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "10-06-2010",
                         bloodGroup: "O+",
                         education: "School",
                         father: "mutabbar Ali",
@@ -741,7 +682,6 @@ export const family = {
                         hobbies: ["Drawing"],
                         favoriteColor: "Pink",
                         favoriteFood: "Pulao",
-                        visitedPlaces: ["JH"],
                         phone: "",
                         about: "Creative and gentle.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -756,7 +696,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "15-06-2012",
                         bloodGroup: "B+",
                         education: "School",
                         father: "mutabbar Ali",
@@ -765,7 +704,6 @@ export const family = {
                         hobbies: ["Cricket"],
                         favoriteColor: "Blue",
                         favoriteFood: "Biryani",
-                        visitedPlaces: ["Jharkhand", "Madya Pradesh", "Bihar"],
                         phone: "",
                         about: "Active and sporty.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -781,7 +719,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "20-06-2015",
                         bloodGroup: "A+",
                         education: "School",
                         father: "mutabbar Ali",
@@ -790,7 +727,6 @@ export const family = {
                         hobbies: ["Storytelling"],
                         favoriteColor: "Purple",
                         favoriteFood: "Noodles",
-                        visitedPlaces: ["JH"],
                         phone: "",
                         about: "Cheerful and expressive.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -805,7 +741,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "06-05-2021",
                         bloodGroup: "B+",
                         education: "School",
                         father: "mutabbar Ali",
@@ -814,7 +749,6 @@ export const family = {
                         hobbies: ["Playing"],
                         favoriteColor: "Red",
                         favoriteFood: "Biscuits",
-                        visitedPlaces: ["JH"],
                         phone: "",
                         about: "Youngest and playful.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -829,7 +763,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "06-02-2026",
                         bloodGroup: "B+",
                         education: "School",
                         father: "mutabbar Ali",
@@ -838,7 +771,6 @@ export const family = {
                         hobbies: ["Playing"],
                         favoriteColor: "Red",
                         favoriteFood: "Biscuits",
-                        visitedPlaces: ["JH"],
                         phone: "",
                         about: "Youngest and playful.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -856,7 +788,6 @@ export const family = {
             image: ahamad_Profile,
             isMarried: true,
             personalInfo: {
-                dob: "",
                 bloodGroup: "B+",
                 education: "Graduate",
                 father: "Shaikh Ali Ullah",
@@ -865,7 +796,6 @@ export const family = {
                 hobbies: ["Work in Shop"],
                 favoriteColor: "Green",
                 favoriteFood: "Non veg Thali",
-                visitedPlaces: ["Saudi Arab", "Mumbai", "Agra"],
                 phone: "9XXXXXXXXX",
                 about: "calm personality.",
                 address: "Sarbhoka, Chhattishgarh"
@@ -875,7 +805,6 @@ export const family = {
                 name: "Sahana Khatun",
                 image: Image1,
                 personalInfo: {
-                    dob: "",
                     bloodGroup: "O+",
                     education: "Graduate",
                     father: "Harun Khan",
@@ -884,7 +813,6 @@ export const family = {
                     hobbies: ["Cooking"],
                     favoriteColor: "Blue",
                     favoriteFood: "Dal Rice",
-                    visitedPlaces: [],
                     phone: "",
                     about: "Gentle and caring.",
                     address: "Sarbhoka, Chhattishgarh"
@@ -900,7 +828,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "-- -- ----",
                         bloodGroup: "B+",
                         education: "School",
                         father: "Ahamad Raza",
@@ -909,7 +836,6 @@ export const family = {
                         hobbies: ["Cricket"],
                         favoriteColor: "Blue",
                         favoriteFood: "Rice",
-                        visitedPlaces: ["Lakhanpur"],
                         phone: "",
                         about: "Active and confident.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -924,7 +850,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "-- -- ----",
                         bloodGroup: "O+",
                         education: "School",
                         father: "Ahamad Raza",
@@ -933,7 +858,6 @@ export const family = {
                         hobbies: ["Drawing"],
                         favoriteColor: "Green",
                         favoriteFood: "Milk",
-                        visitedPlaces: ["Lakhanpur"],
                         phone: "",
                         about: "Calm and creative.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -948,7 +872,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "-- -- ----",
                         bloodGroup: "A+",
                         education: "School",
                         father: "Ahamad Raza",
@@ -957,7 +880,6 @@ export const family = {
                         hobbies: ["Playing"],
                         favoriteColor: "Red",
                         favoriteFood: "Biscuits",
-                        visitedPlaces: ["Lakhanpur"],
                         phone: "",
                         about: "Playful and cheerful.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -972,7 +894,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "-- -- ----",
                         bloodGroup: "B+",
                         education: "School",
                         father: "Ahamad Raza",
@@ -981,7 +902,6 @@ export const family = {
                         hobbies: ["Toys"],
                         favoriteColor: "Yellow",
                         favoriteFood: "Milk",
-                        visitedPlaces: ["Lakhanpur"],
                         phone: "",
                         about: "Youngest and adorable.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -1000,7 +920,6 @@ export const family = {
             isMarried: false,
             spouse: null,
             personalInfo: {
-                dob: "02-02-2002",
                 bloodGroup: "O+",
                 education: "B.Tech",
                 father: "Shaikh Ali Ullah",
@@ -1009,7 +928,6 @@ export const family = {
                 hobbies: ["Coding", "Teaching", "Learning new technologies"],
                 favoriteColor: "Black",
                 favoriteFood: "Soyabeen",
-                visitedPlaces: ["Bhopal", "Kolkatta", "Indore", "Agra", "Roorkee"],
                 phone: "9XXXXXXXXX",
                 about:
                     "Calm and keep learning.",
@@ -1026,7 +944,6 @@ export const family = {
             image: Image6,
             isMarried: true,
             personalInfo: {
-                dob: "01-01-1983",
                 bloodGroup: "A+",
                 education: "School pass",
                 father: "Shaikh Ali Ullah",
@@ -1035,7 +952,6 @@ export const family = {
                 hobbies: ["Singing", "Decorating", "Home Management"],
                 favoriteColor: "Red",
                 favoriteFood: "Rice",
-                visitedPlaces: ["Chattishgarh", "Jharkhand"],
                 phone: "9XXXXXXXXX",
                 about: "Cheerful, artistic, and very caring by nature. Brings positivity to the family.",
                 address: "Talasbaria, Jharkhand"
@@ -1046,7 +962,6 @@ export const family = {
                 name: "Shaikh Suhail Ahamad",
                 image: suhail_Profile,
                 personalInfo: {
-                    dob: "01-01-1981",
                     bloodGroup: "B+",
                     education: "Graduate",
                     father: "Mohammad Shahid",
@@ -1055,7 +970,6 @@ export const family = {
                     hobbies: ["Fitness", "Morning Walk"],
                     favoriteColor: "Black",
                     favoriteFood: "Chicken Curry",
-                    visitedPlaces: ["Bhopal", "Indore"],
                     phone: "",
                     about: "Disciplined, hardworking, and supportive life partner.",
                     address: "Talasbaria, Jharkhand"
@@ -1071,7 +985,6 @@ export const family = {
                     image: mosahid_Profile,
                     isMarried: true,
                     personalInfo: {
-                        dob: "12-08-1998",
                         bloodGroup: "O+",
                         education: "Graduate",
                         father: "Mr. Shaikh Suhail Ahamad",
@@ -1080,7 +993,6 @@ export const family = {
                         hobbies: ["Drawing", "Playing with toys"],
                         favoriteColor: "Green",
                         favoriteFood: "Biryani",
-                        visitedPlaces: ["Delhi", "Saudi Arab", "Qatar", "Chhattishgarh"],
                         phone: "",
                         about: "Quiet, polite, and loving child.",
                         address: "Talasbaria, Jharkhand"
@@ -1091,7 +1003,6 @@ export const family = {
                         name: "Aasma Khatun",
                         image: Image6,
                         personalInfo: {
-                            dob: "2002-08-16",
                             bloodGroup: "A+",
                             education: "",
                             father: "",
@@ -1100,7 +1011,6 @@ export const family = {
                             hobbies: ["Listening to Music", "Cooking"],
                             favoriteColor: "Pink",
                             favoriteFood: "Veg Curry",
-                            visitedPlaces: ["JH"],
                             phone: "",
                             about: "Kind-hearted and supportive wife.",
                             address: "Talasbaria, Jharkhand"
@@ -1116,7 +1026,6 @@ export const family = {
                             isMarried: false,
                             spouse: null,
                             personalInfo: {
-                                dob: "02-01-2024",
                                 bloodGroup: "A+",
                                 education: "Playschool",
                                 father: "Mosahid Raza",
@@ -1125,7 +1034,6 @@ export const family = {
                                 hobbies: ["Coloring", "Playing"],
                                 favoriteColor: "Blue",
                                 favoriteFood: "Milk",
-                                visitedPlaces: ["JH"],
                                 phone: "",
                                 about: "Cheerful and playful little girl.",
                                 address: "Talasbaria, Jharkhand"
@@ -1141,7 +1049,6 @@ export const family = {
                             isMarried: false,
                             spouse: null,
                             personalInfo: {
-                                dob: "28-11-2025",
                                 bloodGroup: "B+",
                                 education: "Playschool",
                                 father: "Mosahid Raza",
@@ -1150,7 +1057,6 @@ export const family = {
                                 hobbies: ["Playing with toys"],
                                 favoriteColor: "Yellow",
                                 favoriteFood: "Milk",
-                                visitedPlaces: ["JH"],
                                 phone: "",
                                 about: "Youngest joy of the family.",
                                 address: "Talasbaria, Jharkhand"
@@ -1168,7 +1074,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "07-06-1999",
                         bloodGroup: "O+",
                         education: "B.Tech",
                         father: "Shaikh Suhail Ahamad",
@@ -1177,7 +1082,6 @@ export const family = {
                         hobbies: ["Drawing", "Cricket"],
                         favoriteColor: "Blue",
                         favoriteFood: "Egg Curry",
-                        visitedPlaces: ["Pune", "Mumbai", "Bhopal", "Chattishgarh"],
                         phone: "",
                         about: "Smart, active, and curious child.",
                         address: "Talasbaria, Jharkhand"
@@ -1193,7 +1097,6 @@ export const family = {
                     image: Image6,
                     isMarried: true,
                     personalInfo: {
-                        dob: "10-05-2000",
                         bloodGroup: "B+",
                         education: "Graduate",
                         father: "Shaikh Suhail Ahamad",
@@ -1202,7 +1105,6 @@ export const family = {
                         hobbies: ["Playing", "Reading"],
                         favoriteColor: "Purple",
                         favoriteFood: "Biryani",
-                        visitedPlaces: ["JH", "CG", "UP"],
                         phone: "",
                         about: "Playful and adorable.",
                         address: "Chapki, Uttar Pradesh"
@@ -1212,7 +1114,6 @@ export const family = {
                         name: "Anwar khan",
                         image: anwar_Profile,
                         personalInfo: {
-                            dob: "1999-11-30",
                             bloodGroup: "A+",
                             education: "Graduate",
                             father: "Mohammad Aftab",
@@ -1221,7 +1122,6 @@ export const family = {
                             hobbies: ["Cooking", "Gardening"],
                             favoriteColor: "Purple",
                             favoriteFood: "Vegetable Curry",
-                            visitedPlaces: ["Bhopal"],
                             phone: "",
                             about: "Gentle and caring.",
                             address: "Chapki, Uttar Pradesh"
@@ -1237,7 +1137,6 @@ export const family = {
                             isMarried: true,
                             spouse: null,
                             personalInfo: {
-                                dob: "21-08-2025",
                                 bloodGroup: "O+",
                                 education: "Infant",
                                 father: "Anwar khan",
@@ -1246,7 +1145,6 @@ export const family = {
                                 hobbies: ["Smiling"],
                                 favoriteColor: "Blue",
                                 favoriteFood: "Milk",
-                                visitedPlaces: ["JH"],
                                 phone: "",
                                 about: "Happy and calm baby.",
                                 address: "Chapki, Uttar Pradesh"
@@ -1262,7 +1160,6 @@ export const family = {
                             isMarried: false,
                             spouse: null,
                             personalInfo: {
-                                dob: "26-02-2024",
                                 bloodGroup: "A+",
                                 education: "Infant",
                                 father: "Anwar khan",
@@ -1271,7 +1168,6 @@ export const family = {
                                 hobbies: ["Sleeping"],
                                 favoriteColor: "Pink",
                                 favoriteFood: "Milk",
-                                visitedPlaces: ["Jh"],
                                 phone: "",
                                 about: "Newest blessing of the family.",
                                 address: "Chapki, Uttar Pradesh"
@@ -1289,7 +1185,6 @@ export const family = {
                     image: jugnu_Profile,
                     isMarried: true,
                     personalInfo: {
-                        dob: "25-04-2003",
                         bloodGroup: "B+",
                         education: "Graduate",
                         father: "Shaikh Suhail Ahamad",
@@ -1298,7 +1193,6 @@ export const family = {
                         hobbies: [""],
                         favoriteColor: "Yellow",
                         favoriteFood: "Milk",
-                        visitedPlaces: ["Aurangabad", "JH", "CG"],
                         phone: "",
                         about: "Joyful and energetic.",
                         address: "Aurangabad, Maharashtra"
@@ -1311,7 +1205,6 @@ export const family = {
                             name: "Hanifa Fatima",
                             image: child1,
                             personalInfo: {
-                                dob: "08-02-2026",
                                 bloodGroup: "O+",
                                 education: "Infant",
                                 about: "Daughter of Jugnu Vahdat and Zeeshan Anas Siddiqui.",
@@ -1321,7 +1214,6 @@ export const family = {
                                 hobbies: ["Eating", "Playing"],
                                 favoriteColor: "Yellow",
                                 favoriteFood: "Milk",
-                                visitedPlaces: ["Aurangabad", "JH", "CG"],
                                 phone: "",
                                 address: "Aurangabad, Maharashtra"
                             }
@@ -1332,7 +1224,6 @@ export const family = {
                         name: "Zeeshan Anas Siddiqui",
                         image: zeeshan_Profile,
                         personalInfo: {
-                            dob: "1998-04-25",
                             bloodGroup: "O+",
                             education: "Graduate",
                             father: "Mohammad Rizwan",
@@ -1341,7 +1232,6 @@ export const family = {
                             hobbies: ["Sports", "Music"],
                             favoriteColor: "Blue",
                             favoriteFood: "Paneer Butter Masala",
-                            visitedPlaces: ["Bhopal", "Indore"],
                             phone: "",
                             about: "Supportive and kind-hearted.",
                             address: "Aurangabad, Maharashtra"
@@ -1355,7 +1245,6 @@ export const family = {
                     isMarried: true,
                     spouse: null,
                     personalInfo: {
-                        dob: "--",
                         bloodGroup: "O+",
                         education: "Madarsa",
                         father: "Shaikh Suhail Ahamad",
@@ -1364,7 +1253,6 @@ export const family = {
                         hobbies: ["Sports"],
                         favoriteColor: "Black",
                         favoriteFood: "Biryani",
-                        visitedPlaces: ["JH", "CG"],
                         phone: "",
                         about: "Happy and calm boy.",
                         address: "Talasbaria, Jharkhand"
@@ -1383,7 +1271,6 @@ export const family = {
             image: Image6,
             isMarried: true,
             personalInfo: {
-                dob: "",
                 bloodGroup: "O+",
                 education: "Graduate",
                 father: "Shaikh Ali Ullah",
@@ -1392,7 +1279,6 @@ export const family = {
                 hobbies: ["Cooking", "Reading"],
                 favoriteColor: "Yellow",
                 favoriteFood: "Pulao",
-                visitedPlaces: ["Mumbai", "Delhi", "JH"],
                 phone: "9XXXXXXXXX",
                 about: "Youngest sibling, creative and ambitious.",
                 address: "Nagpur, Chhattishgarh"
@@ -1402,7 +1288,6 @@ export const family = {
                 name: "Rahat Hussain",
                 image: rahat_Profile,
                 personalInfo: {
-                    dob: "",
                     bloodGroup: "B+",
                     education: "Graduate",
                     father: "Mohammad Saif",
@@ -1411,7 +1296,6 @@ export const family = {
                     hobbies: ["Reading"],
                     favoriteColor: "Blue",
                     favoriteFood: "Rice",
-                    visitedPlaces: ["Bhopal"],
                     phone: "",
                     about: "Supportive and understanding.",
                     address: "Nagpur, Chhattishgarh"
@@ -1426,7 +1310,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "",
                         bloodGroup: "B+",
                         education: "School",
                         father: "Rahat Hussain",
@@ -1435,7 +1318,6 @@ export const family = {
                         hobbies: ["Toys"],
                         favoriteColor: "Blue",
                         favoriteFood: "Milk",
-                        visitedPlaces: ["Bhopal"],
                         phone: "",
                         about: "Playful and smart.",
                         address: "Nagpur, Chhattishgarh"
@@ -1450,7 +1332,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "",
                         bloodGroup: "O+",
                         education: "School",
                         father: "Rahat Hussain",
@@ -1459,7 +1340,6 @@ export const family = {
                         hobbies: ["Drawing"],
                         favoriteColor: "Pink",
                         favoriteFood: "Milk",
-                        visitedPlaces: ["Bhopal"],
                         phone: "",
                         about: "Sweet and calm.",
                         address: "Nagpur, Chhattishgarh"
@@ -1474,7 +1354,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "",
                         bloodGroup: "A+",
                         education: "School",
                         father: "Rahat Hussain",
@@ -1483,7 +1362,6 @@ export const family = {
                         hobbies: ["Playing"],
                         favoriteColor: "Yellow",
                         favoriteFood: "Milk",
-                        visitedPlaces: ["Bhopal"],
                         phone: "",
                         about: "Youngest joy.",
                         address: "Nagpur, Chhattishgarh"
@@ -1501,7 +1379,6 @@ export const family = {
             image: Image6,
             isMarried: true,
             personalInfo: {
-                dob: "14-02-1994",
                 bloodGroup: "O+",
                 education: "Graduate",
                 father: "Shaikh Ali Ullah",
@@ -1510,7 +1387,6 @@ export const family = {
                 hobbies: ["Painting", "Cooking"],
                 favoriteColor: "Sky Blue",
                 favoriteFood: "Veg Biryani",
-                visitedPlaces: ["Jharkhand"],
                 phone: "9XXXXXXXXX",
                 about: "Soft-spoken and loving.",
                 address: "Sarbhoka, Chhattishgarh"
@@ -1524,7 +1400,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "",
                         bloodGroup: "B+",
                         education: "School",
                         father: "",
@@ -1533,7 +1408,6 @@ export const family = {
                         hobbies: ["Playing", "Drawing"],
                         favoriteColor: "Blue",
                         favoriteFood: "Milk",
-                        visitedPlaces: ["Ambikapur", "Korba"],
                         phone: "",
                         about: "Cute and playful.",
                         address: "Sarbhoka, Chhattishgarh"
@@ -1551,7 +1425,6 @@ export const family = {
             image: Image6,
             isMarried: true,
             personalInfo: {
-                dob: "02-10-2000",
                 bloodGroup: "O+",
                 education: "Graduate",
                 father: "Shaikh Ali Ullah",
@@ -1560,7 +1433,6 @@ export const family = {
                 hobbies: ["Designing", "Cooking"],
                 favoriteColor: "Purple",
                 favoriteFood: "Pulao",
-                visitedPlaces: ["Jharkhand", "Korba"],
                 phone: "9XXXXXXXXX",
                 about: "Creative and graceful.",
                 address: "Korba, Chhattishgarh"
@@ -1569,7 +1441,6 @@ export const family = {
                 name: "Wasim Khan",
                 image: wasim_Profile,
                 personalInfo: {
-                    dob: "",
                     bloodGroup: "B+",
                     education: "Graduate",
                     father: "",
@@ -1578,7 +1449,6 @@ export const family = {
                     hobbies: ["Travel"],
                     favoriteColor: "Black",
                     favoriteFood: "Chicken Curry",
-                    visitedPlaces: ["Indore"],
                     phone: "",
                     about: "Supportive partner.",
                     address: "Korba, Chhattishgarh"
@@ -1594,7 +1464,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "25-12-2021",
                         bloodGroup: "B+",
                         education: "School",
                         father: "Wasim Khan",
@@ -1603,7 +1472,6 @@ export const family = {
                         hobbies: ["Football"],
                         favoriteColor: "Blue",
                         favoriteFood: "Rice",
-                        visitedPlaces: ["Korba"],
                         phone: "",
                         about: "Energetic and playful.",
                         address: "Korba, Chhattishgarh"
@@ -1618,7 +1486,6 @@ export const family = {
                     isMarried: false,
                     spouse: null,
                     personalInfo: {
-                        dob: "13-11-2022",
                         bloodGroup: "O+",
                         education: "School",
                         father: "Wasim Khan",
@@ -1627,7 +1494,6 @@ export const family = {
                         hobbies: ["Toys"],
                         favoriteColor: "Yellow",
                         favoriteFood: "Milk",
-                        visitedPlaces: [],
                         phone: "",
                         about: "Youngest and adorable.",
                         address: "Korba, Chhattishgarh"

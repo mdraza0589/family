@@ -61,7 +61,6 @@ const ProfilePage = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {info.father && <InfoRow label="Father" value={info.father} />}
                     {info.mother && <InfoRow label="Mother" value={info.mother} />}
-                    {info.dob && <InfoRow label="Born" value={info.dob} />}
                     {info.bloodGroup && <InfoRow label="Blood Type" value={info.bloodGroup} />}
                     {info.education && <InfoRow label="Education" value={info.education} />}
                     {info.address && <InfoRow label="Address" value={info.address} />}
